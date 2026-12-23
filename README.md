@@ -1,27 +1,68 @@
-<h1 align="center">Hi 👋, I'm Pranav Jain</h1>
-<h3 align="center">Passionate and skilled Web Developer with expertise in frontend development, seeking opportunities to leverage technical proficiency and creative problem-solving abilities to contribute to innovative projects and deliver exceptional user experiences.</h3>
+# Pranav Jain
 
-<p align="left"> <a href="https://twitter.com/pranavjain999" target="blank"><img src="https://img.shields.io/twitter/follow/pranavjain999?logo=twitter&style=for-the-badge" alt="pranavjain999" /></a> </p>
+Software Engineer focused on **frontend systems, full-stack web applications, and applied AI/LLM engineering**.
 
-- 🌱 I’m currently learning **Back-End Development**
+I build scalable, maintainable interfaces and end-to-end applications with **React, Next.js, and TypeScript**, alongside practical **AI/LLM systems** spanning **RAG pipelines, Model Context Protocol (MCP) tool servers, streaming agent interfaces, and LLM evaluation**.
 
-- 👨‍💻 All of my projects are available at [https://pranavjain.netlify.app/](https://pranavjain.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pranavportfolio--nine.vercel.app-18181b?style=flat-square&logo=vercel&logoColor=white)](https://pranavportfolio-nine.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pranav_Jain-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranav-jain-32179722a/)
+[![Email](https://img.shields.io/badge/Email-masterpranavjain2%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white)](mailto:masterpranavjain2@gmail.com)
 
-- 💬 Ask me about **React, Front-End Technologies**
+---
 
-- 📫 How to reach me **masterpranavjain2@gmail.com**
+### Engineering Focus
 
-- ⚡ Fun fact **I'm a travelling enthusiast (shows you have a life outside of code).**
+- **Frontend & UI Architecture** — React, Next.js (App Router), TypeScript, Redux Toolkit, Tailwind CSS, ShadCN / Radix UI, responsive data visualization
+- **Full-Stack Web Engineering** — Node.js, Express, FastAPI, REST APIs, MongoDB / Mongoose, Supabase (PostgreSQL), Convex, authentication & Stripe payments
+- **Applied AI & LLM Engineering** — RAG pipelines (embeddings, query rewriting, reranking), MCP tool servers, streaming LLM tool-calling UX, and LLM evaluation
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/pranavjain999" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="pranavjain999" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/pranav jain" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pranav jain" height="30" width="40" /></a>
-<a href="https://fb.com/pranav" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="pranav" height="30" width="40" /></a>
-<a href="https://instagram.com/heyypranavjain" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="heyypranavjain" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+### Technical Stack
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=pranavjain12&show_icons=true&locale=en&layout=compact" alt="pranavjain12" /></p>
+| Area | Technologies |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Python, SQL, HTML/CSS |
+| **Frontend** | React, Next.js, Redux Toolkit, Tailwind CSS, ShadCN / Radix UI, Recharts, Framer Motion |
+| **Backend & APIs** | Node.js, Express, FastAPI, REST APIs, Server-Sent Events (SSE), OpenAPI / Swagger, Zod |
+| **Data & Auth** | MongoDB, Mongoose, Supabase (PostgreSQL), Convex, NextAuth, Stack Auth, Stripe |
+| **AI & LLM** | LLM Engineering, AI Evaluation, RAG, MCP (`mcp`), Ollama, OpenAI API, ChromaDB, LiteLLM, LangChain, AssemblyAI, Gradio |
+| **Tooling** | Git, GitHub, Vercel, Vite, Pydantic, Pytest |
+
+---
+
+### Selected Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [**APEX — F1 Race Intelligence**](https://github.com/PranavJAIN12/f1-dashboard) | Production-oriented F1 analytics monorepo backed by OpenF1, featuring a **19-tool MCP server** and a streamed **Ollama tool-calling chat endpoint**. | Next.js, TypeScript, FastAPI, Python, MCP, Ollama, Recharts |
+| [**Insurellm RAG Assistant**](https://github.com/PranavJAIN12/rag_implementation) | Local Retrieval-Augmented Generation assistant with document ingestion, **query rewriting, semantic vector search, reranking**, and a Gradio chat UI. | Python, Ollama, ChromaDB, LangChain, LiteLLM, Gradio |
+| [**CoachLume — AI Voice Agent**](https://github.com/PranavJAIN12/ai_voice_agent) · [Live](https://coachlume.vercel.app) | AI voice coaching and resume-based interview platform with real-time transcription, discussion rooms, and ATS-style checks. | Next.js, Convex, Stack Auth, AssemblyAI, OpenAI, Tailwind CSS |
+| [**Bazaaro**](https://github.com/PranavJAIN12/bazaaro) | Full-stack e-commerce application with product search, cart state management, authentication, address handling, and Stripe checkout. | Next.js, Redux Toolkit, MongoDB, NextAuth, Stripe, ShadCN UI |
+| [**BlogVerse**](https://github.com/PranavJAIN12/blogpost) · [Live](https://blogverse-ten.vercel.app) | Full-stack blogging platform with authentication, MDX/Remark/Rehype rendering, syntax highlighting, and interactive reading features. | Next.js, Supabase, Tailwind CSS, ShadCN UI, Framer Motion |
+| [**Shortify (Linkify)**](https://github.com/PranavJAIN12/Linkify--URL-shortner) · [Live](https://linkify-url-shortner.vercel.app) | Focused full-stack URL shortener with user authentication, custom short links, and MongoDB persistence. | Next.js, MongoDB, NextAuth, Tailwind CSS, ShadCN UI |
+
+More projects and experiments: [`new_next_portfolio`](https://github.com/PranavJAIN12/new_next_portfolio) ([Live](https://pranavportfolio-nine.vercel.app)) · [`pandamatch_next`](https://github.com/PranavJAIN12/pandamatch_next) ([Live](https://pandamatch-next.vercel.app)) · [`react_admin_dashboard`](https://github.com/PranavJAIN12/react_admin_dashboard) ([Live](https://react-admin-dashboard-six-wheat.vercel.app)) · [`Respondr`](https://github.com/PranavJAIN12/Respondr) ([Live](https://respondr.vercel.app))
+
+---
+
+### Language Breakdown
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=PranavJAIN12&layout=compact&hide_border=true&title_color=18181b&text_color=52525b&bg_color=00000000)
+
+---
+
+### Currently Interested In
+
+- Designing reliable, testable **AI/LLM applications** and evaluation workflows
+- Building clean **agent/tool integrations with MCP** and streaming interfaces
+- Scaling **Next.js / TypeScript** frontend architecture and full-stack developer tooling
+- Open-source collaboration on web engineering and applied AI projects
+
+---
+
+### Contact
+
+- **Portfolio:** [pranavportfolio-nine.vercel.app](https://pranavportfolio-nine.vercel.app)
+- **LinkedIn:** [linkedin.com/in/pranav-jain-32179722a](https://www.linkedin.com/in/pranav-jain-32179722a/)
+- **Email:** [masterpranavjain2@gmail.com](mailto:masterpranavjain2@gmail.com)
